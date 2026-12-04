@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I’m Mohssine Echlaihi
 
-<!--
-**mohssine0e/mohssine0e** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a final-year Software Engineering student at ENSA Al Hoceima looking for a 5–6 month PFE internship in Java backend or software engineering. I build services with Java and Spring Boot and enjoy making them easier to test, deploy, and debug.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it does |
+| --- | --- |
+| [microPass](https://github.com/mohssine0e/microPass) | Self-hosted deployment platform that builds Docker containers from Git, streams live build logs, and checks readiness before switching traffic. Built with Java 21, Spring Boot, React, PostgreSQL, and RabbitMQ. |
+| [PulseTrack](https://github.com/mohssine0e/pulsetrack) | Self-hosted product analytics with a Spring Boot backend, React dashboard, TypeScript SDK, and PostgreSQL. |
+| [Student Enrollment Microservices](https://github.com/mohssine0e/student-enrollment-microservices) | Academic project with Spring Boot services, an API gateway, and a separate MySQL database for each data-owning service. |
+| [ActionsPath](https://github.com/mohssine0e/actionspath) | A terminal-based CI/CD learning tool with editable GitHub Actions scenarios and hands-on labs. |
+
+**Certification:** Oracle Certified Professional, Java SE 11 Developer
+
+[LinkedIn](https://www.linkedin.com/in/mohssineechlaihi/)
